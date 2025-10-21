@@ -1,5 +1,3 @@
-# API Contract
-
 ## Autenticación
 
 | Acción | Endpoint | Método | Request | Response |
