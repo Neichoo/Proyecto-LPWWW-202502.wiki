@@ -7,4 +7,4 @@
 
 **[Diagrama de Componentes](https://github.com/Neichoo/Proyecto-LPWWW-202502/wiki/Diagrama-de-Componentes)**
 
-**[Modelo de Negocio](https://github.com/Neichoo/Proyecto-LPWWW-202502/wiki/Modelo-de-Negocios)**
+**[Modelo de Negocios](https://github.com/Neichoo/Proyecto-LPWWW-202502/wiki/Modelo-de-Negocios)**
