@@ -41,6 +41,6 @@ Cobraremos en base a tiers correspondientes al tamaño del local con expansiones
     - Ilimitadas cuentas de delivery.
 Todos nuestros planes incluyen cuentas ilimitadas de clientes.
 Además, se pueden pagar cuentas adicionales para cualquiera de los Tiers:
-    - 1 administrador: $ 10.000
-    - 1 cajero: $ 5.000
-    - 1 delivery: $ 2.000
+- 1 administrador: $ 10.000
+- 1 cajero: $ 5.000
+- 1 delivery: $ 2.000
